@@ -168,10 +168,9 @@ Everything is visible, in real time, at [fiveshield.co/dashboard](https://fivesh
 | 100 | $4.25 | ~$127.50 | $0.0425 /player/day |
 | 200 | $8.60 | ~$258.00 | $0.0430 /player/day |
 | 500 | $18.60 | ~$558.00 | $0.0372 /player/day |
-| 1,024 | $36.89 | ~$1,106.76 | $0.0360 /player/day |
-| 2,048 | $67.61 | ~$2,028.36 | $0.0330 /player/day |
+| More than 500 | $18.60 | ~$558.00 | players above 500 are not billed |
 
-A **$2.25 CAD/day minimum** applies while your server is enabled — that covers any daily peak up to 50 players. Beyond that, per-player rates are tiered and volume discounts apply automatically, down to **$0.030/player/day** at the margin. Try the live calculator at [fiveshield.co/#pricing](https://fiveshield.co/#pricing).
+A **$2.25 CAD/day minimum** applies while your server is enabled — that covers any daily peak up to 50 players. Beyond that, per-player rates are tiered and volume discounts apply automatically, down to **$0.030/player/day** at the margin. A server is billed for **at most 500 players**, so it pays at most **$18.60 CAD per day** (about $558 CAD per 30 days), whatever its size. Try the live calculator at [fiveshield.co/#pricing](https://fiveshield.co/#pricing).
 
 **Everything is included** in that price — DDoS protection, CDN, control panel, txAdmin shielding and 24/7 support. There are no add-ons.
 
