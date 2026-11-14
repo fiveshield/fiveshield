@@ -134,6 +134,7 @@ Server owners pick their preferred proxy region from the dashboard; multiple con
 | Region | Location |
 | --- | --- |
 | 🇨🇦 North America | Beauharnois, Canada |
+| 🇺🇸 North America | Virginia · Oregon, United States |
 | 🇫🇷 Europe | Gravelines · Roubaix · Strasbourg, France |
 | 🇩🇪 Europe | Frankfurt, Germany |
 | 🇬🇧 Europe | London, United Kingdom |
