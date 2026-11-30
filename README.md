@@ -196,6 +196,7 @@ A **$2.25 CAD/day minimum** applies while your server is enabled — that covers
 
 * **[CFX Finder](https://fiveshield.co/en/cfx-finder)** — look up any FiveM server from its `cfx.re/join/` code: player count, resources, build number, game type, and a direct connect link. Free, no account needed.
 * **[Blog](https://fiveshield.co/en/blog)** — guides on FiveM DDoS protection, server hardening and performance.
+* **[RedM anti-DDoS guide](https://fiveshield.co/en/blog/redm-anti-ddos)** — how a RedM server is protected: the same FXServer, the same `server.cfg` block and the same pricing as FiveM. Also in [French](https://fiveshield.co/fr/blog/anti-ddos-redm).
 * **[Status page](https://status.fiveshield.co)** — live service health.
 
 ---
