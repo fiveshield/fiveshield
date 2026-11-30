@@ -208,7 +208,7 @@ Visit **[fiveshield.co](https://fiveshield.co)** to:
 * Read the installation and architecture guides
 * Join our [Discord](https://discord.fiveshield.co) for live support, 24/7
 
-Available in **English and French**. Reviews on [Trustpilot](https://www.trustpilot.com/review/fiveshield.co).
+Available in **[English](https://fiveshield.co/en)** and **[French](https://fiveshield.co/fr)**. Reviews on [Trustpilot](https://www.trustpilot.com/review/fiveshield.co).
 
 ---
 
