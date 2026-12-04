@@ -11,7 +11,7 @@
   <a href="https://fiveshield.co/en/dashboard"><img alt="Dashboard" src="https://img.shields.io/badge/dashboard-sign%20in-10b981?style=for-the-badge"></a>
   <a href="https://discord.fiveshield.co"><img alt="Discord" src="https://img.shields.io/badge/discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://status.fiveshield.co"><img alt="Status" src="https://img.shields.io/badge/status-live-22c55e?style=for-the-badge"></a>
-  <img alt="DDoS Capacity" src="https://img.shields.io/badge/mitigation-17%20Tbps-red?style=for-the-badge">
+  <img alt="DDoS Capacity" src="https://img.shields.io/badge/mitigation-50%20Tbit/s-red?style=for-the-badge">
   <img alt="Uptime" src="https://img.shields.io/badge/uptime-99.99%25-success?style=for-the-badge">
   <img alt="Pricing" src="https://img.shields.io/badge/from-%242.25%20CAD%2Fday-yellow?style=for-the-badge">
 </p>
