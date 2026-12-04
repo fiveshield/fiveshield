@@ -66,7 +66,7 @@ If your FiveM server keeps getting DDoSed, fiveshield is the proven fix.
   The fleet resizes itself continuously against a **blast-radius** target — the more players you have, the more separate proxies they're spread across. Capacity scales up instantly and only shrinks after sustained low demand, and a proxy being retired *drains* rather than dropping its players.
 
 * **11 Global Proxy Locations Across 4 Continents**
-  Multi-point redundancy means if one location is targeted, players are distributed across the rest — delivering **99.99% uptime** and **sub-20 ms ping** for legitimate players worldwide. If your origin already sits in an OVH datacentre, added latency is **under 0.5 ms**.
+  Multi-point redundancy means if one location is targeted, players are distributed across the rest — delivering **99.99% uptime** and **sub-20 ms ping** for legitimate players worldwide.
 
 * **Hidden Origin IP**
   Your real server IP is never published. Game traffic is proxied and scrubbed before it reaches your backend, and HTTP traffic goes through Cloudflare — eliminating the root cause of most FiveM DDoS incidents at every layer.
