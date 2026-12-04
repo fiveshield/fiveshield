@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>The #1 Anti-DDoS Protection for FiveM &amp; RedM Servers</strong><br>
-  Per-player proxy isolation, kernel-level packet filtering, 17 Tbps mitigation capacity,
+  Per-player proxy isolation, kernel-level packet filtering, 50 Tbps mitigation capacity,
   and 11 proxy locations across 4 continents — with no Lua resource to install.
 </p>
 
@@ -47,8 +47,8 @@ If your FiveM server keeps getting DDoSed, fiveshield is the proven fix.
 
 ## 🌐 Key Features
 
-* **17 Tbps DDoS Mitigation Capacity**
-  Our L4 proxy fleet runs on top-tier OVHcloud infrastructure with **17 Tbps** of global attack-absorption capacity — enough to stop any real-world DDoS attack aimed at a FiveM server.
+* **50 Tbps DDoS Mitigation Capacity**
+  Our L4 proxy fleet runs on top-tier OVHcloud infrastructure with **50 Tbps** of global attack-absorption capacity — enough to stop any real-world DDoS attack aimed at a FiveM server.
 
 * **Layer 3, 4 & 7 DDoS Protection**
   Defense against UDP/TCP/ICMP floods, SYN floods, amplification attacks and L7 abuse — optimized for FiveM's UDP game traffic and HTTP resource downloads.
@@ -213,6 +213,6 @@ Available in **[English](https://fiveshield.co/en)** and **[French](https://five
 
 ---
 
-**fiveshield isn't a generic scrubber. It's the #1 purpose-built anti-DDoS solution for FiveM and RedM** — per-player isolated, kernel-filtered, origin-hidden, and backed by 17 Tbps of mitigation capacity across 4 continents.
+**fiveshield isn't a generic scrubber. It's the #1 purpose-built anti-DDoS solution for FiveM and RedM** — per-player isolated, kernel-filtered, origin-hidden, and backed by 50 Tbps of mitigation capacity across 4 continents.
 
 *Keywords: anti ddos fivem, best anti ddos fivem 2026, fivem ddos protection, redm ddos protection, fivem server protection, fivem reverse proxy, stop ddos attacks fivem, fivem ddos mitigation, fivem low latency proxy, cfx server protection, fivem anti ddos no subscription.*
